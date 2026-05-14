@@ -1,0 +1,54 @@
+:root {
+  --bg-dark: #0f172a;
+  --primary: #6366f1;
+  --accent: #a855f7;
+  font-family: 'Poppins', sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden; /* Mencegah scroll samping */
+}
+
+/* INI KUNCI PERBAIKANNYA */
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left; /* Reset text align default */
+}
+
+/* Scrollbar Keren */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--primary), var(--accent));
+  border-radius: 5px;
+}
+
+/* Warna saat teks diblok/diseleksi */
+::selection {
+  background: #a855f7; /* Ungu Neon */
+  color: white;
+  text-shadow: 0 0 10px #a855f7;
+}
+
+/* Scrollbar Firefox (Opsional) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #6366f1 #0f172a;
+}
